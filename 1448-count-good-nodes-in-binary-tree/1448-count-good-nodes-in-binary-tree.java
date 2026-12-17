@@ -23,22 +23,14 @@ class Solution {
         }
     }
     public int goodNodes(TreeNode root) {
-        if(root == null)
+        return count(root, Integer.MIN_VALUE);
+    }
+    public int count(TreeNode node, int pathMax){
+        if(node == null)
             return 0;
-        Deque<Entry> stack = new ArrayDeque<>();
-        stack.push(new Entry(root, root.val));
-        int count = 0;
-        while(!stack.isEmpty()){
-            Entry entry = stack.pop();
-            TreeNode node = entry.node;
-            if(node.val >= entry.maxSoFar)
-                count++;
-            int nextMax = Math.max(entry.maxSoFar, node.val);
-            if(node.right != null)
-                stack.push(new Entry(node.right, nextMax));
-            if(node.left != null)
-                stack.push(new Entry(node.left, nextMax));
-        }
-        return count;
+        int count = node.val >= pathMax ? 1 : 0;
+        int nextMax = Math.max(pathMax, node.val);
+        //System.out.println("pathMax "+pathMax+"nextMax "+nextMax);
+        return count + count(node.left, nextMax) + count(node.right, nextMax);
     }
 }
