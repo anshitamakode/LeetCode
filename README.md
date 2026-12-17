@@ -20,6 +20,7 @@ My LC Profile
 | [0663-equal-tree-partition](https://github.com/anshitamakode/LeetCode/tree/master/0663-equal-tree-partition) |
 | [0783-search-in-a-binary-search-tree](https://github.com/anshitamakode/LeetCode/tree/master/0783-search-in-a-binary-search-tree) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -50,6 +51,7 @@ My LC Profile
 | [0663-equal-tree-partition](https://github.com/anshitamakode/LeetCode/tree/master/0663-equal-tree-partition) |
 | [0783-search-in-a-binary-search-tree](https://github.com/anshitamakode/LeetCode/tree/master/0783-search-in-a-binary-search-tree) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Array
 |  |
 | ------- |
@@ -113,6 +115,7 @@ My LC Profile
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anshitamakode/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0663-equal-tree-partition](https://github.com/anshitamakode/LeetCode/tree/master/0663-equal-tree-partition) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -124,6 +127,7 @@ My LC Profile
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anshitamakode/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1036-rotting-oranges](https://github.com/anshitamakode/LeetCode/tree/master/1036-rotting-oranges) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/anshitamakode/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Graph
 |  |
 | ------- |
